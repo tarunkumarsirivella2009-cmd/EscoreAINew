@@ -1,0 +1,8 @@
+{
+  "name": " E-score",
+  "description": "AI-powered educational platform that predicts student responses, diagnoses misconceptions, and creates personalized learning pathways.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
